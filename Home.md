@@ -1,1 +1,1 @@
-![](https://im3.ezgif.com/tmp/ezgif-3-49c300539351.gif)
+![](https://imgur.com/a/UN5EygP)
