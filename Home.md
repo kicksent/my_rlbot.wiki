@@ -1,2 +1,2 @@
 Testing
-![](https://imgur.com/a/UN5EygP)
+<img src="https://imgur.com/a/UN5EygP" width="400" />
